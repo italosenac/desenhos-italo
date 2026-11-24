@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Desenho Italo · Museu Ciência Viva</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='estilo.css') }}">
+  <script defer src="{{ url_for('static', filename='desenho.js') }}"></script>
+</head>
+<body>
+  <header><span class="marca" aria-hidden="true">✳</span><span>Museu Ciência Viva<small>Uma experiência com inteligência artificial</small></span></header>
+  <main>
+    <div class="introducao"><p class="etiqueta">DESENHE E A IA ADIVINHA</p><h1>Desenho Italo<span>.</span></h1>
+    <p>Desenhe uma das categorias abaixo. A IA também pode responder “não sei”.</p>
+    {% if apresentacao %}<p class="nota">APRESENTAÇÃO — exemplos de teste, registros simulados em banco separado. Não são desenhos de visitantes.</p>{% endif %}
+    {% if hospedado_aws %}<p class="nota">Versão de apresentação na AWS. O desenho é enviado ao servidor deste projeto, que executa nossa CNN, sem API externa de IA. <a href="/apresentacao/">Ver prints e PDF</a></p>{% endif %}</div>
+    <div class="colunas">
+      <section class="painel" aria-labelledby="titulo-desenho">
+        <div class="cabecalho"><h2 id="titulo-desenho">Solte a imaginação</h2><span>Mouse ou toque</span></div>
+        <canvas id="tela" width="560" height="560" aria-label="Área de desenho livre. Use o mouse ou toque para desenhar.">Seu navegador precisa suportar Canvas.</canvas>
+        <div class="acoes"><button id="adivinhar">Adivinhar</button><button id="limpar" class="secundario">Limpar</button></div>
+        <p class="conhecidas">A IA conhece: {{ categorias.values()|join(', ') }}. Você pode desenhar qualquer outra coisa também.</p>
+      </section>
+      <div class="lateral">
+        <section class="painel resultado" aria-labelledby="titulo-palpite">
+          <p class="etiqueta">O PALPITE DA IA</p><h2 id="titulo-palpite" aria-live="polite">O que vai aparecer por aqui?</h2>
+          <p id="confianca">Faça um desenho e toque em Adivinhar.</p>
+          <p class="nota">A confiança é uma estimativa do modelo e pode estar errada. A IA também pode dizer que não sabe.</p>
+          <fieldset id="feedback" disabled><legend>A IA acertou?</legend>
+            <label for="categoria">Categoria correta</label>
+            <select id="categoria"><option value="">Selecione quando necessário</option>{% for codigo, nome in categorias.items() %}<option value="{{ codigo }}">{{ nome }}</option>{% endfor %}<option value="outro">Outro desenho (desconhecido)</option></select>
+            <p id="ajuda-feedback" class="nota">Se errou, informe a categoria correta.</p>
+            <div class="acoes"><button id="acertou" class="secundario">Acertou</button><button id="errou" class="secundario">Errou</button></div>
+          </fieldset><p id="aviso" role="status"></p>
+        </section>
+        <section class="painel chat" aria-labelledby="titulo-chat"><h2 id="titulo-chat">Converse com o museu</h2>
+          <p class="nota">Chat local por palavras-chave. As respostas consultam os registros do banco.</p>
+          <label for="origem">Consultar registros</label><select id="origem"><option value="demonstracao">Demonstração ao vivo</option><option value="simulado">Simulados (fictícios)</option><option value="todos">Todos (inclui fictícios)</option></select>
+          <div id="mensagens" role="log" aria-live="polite"><p class="balao">Você pode perguntar: quantos desenhos foram feitos? Qual a taxa de acerto? Quais desenhos a IA mais confunde? Quantas vezes não soube responder?</p></div>
+          <form id="form-chat"><label for="pergunta">Sua pergunta</label><div class="entrada-chat"><input id="pergunta" maxlength="500" required placeholder="Ex.: Qual é a taxa de acerto?"><button>Enviar</button></div></form>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer>Ítalo Rodrigues Pereira · ADS · 4º módulo · SENAC/PE <span>{% if hospedado_aws %}Processamento no servidor AWS do projeto. CNN própria treinada do zero.{% else %}Processamento local. Nenhum desenho é enviado para serviços externos.{% endif %}</span></footer>
+</body>
+</html>

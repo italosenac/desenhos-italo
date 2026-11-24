@@ -1,0 +1,14 @@
+{
+  "url": "http://44.223.109.144",
+  "palpite": {
+    "aceita": true,
+    "categoria_prevista": "house",
+    "confianca": 0.9999723434448242,
+    "id": 6,
+    "mensagem": "Acho que você desenhou: Casa."
+  },
+  "chat": {
+    "resposta": "[Demonstração] Foram registrados 2 desenhos (tentativas não vazias)."
+  },
+  "nota": "Validação técnica automática sem feedback; não representa avaliação humana ao vivo."
+}

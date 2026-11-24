@@ -1,0 +1,6 @@
+{
+  "imagens_comparadas": 9400,
+  "erro_absoluto_maximo_logits": 1.9073486328125e-05,
+  "palpites_identicos": true,
+  "origem": "modelo_cnn14.keras, pesos próprios"
+}

@@ -1,0 +1,30 @@
+{
+  "tipo": "cnn",
+  "arquivo_modelo": "modelo_cnn14.keras",
+  "categorias": [
+    "house",
+    "tree",
+    "car",
+    "fish",
+    "circle",
+    "star",
+    "sun",
+    "umbrella",
+    "apple",
+    "flower",
+    "clock",
+    "bicycle",
+    "dog",
+    "heart"
+  ],
+  "temperatura": 1.3340889697185645,
+  "politica": {
+    "confianca": 0.5,
+    "margem": 0.1,
+    "densidade_minima": 0.01,
+    "densidade_maxima": 0.7,
+    "distancia_maxima": 2.0,
+    "desconhecida_maxima": 0.15
+  },
+  "ativa": true
+}

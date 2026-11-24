@@ -1,0 +1,2 @@
+# Opcional: usa o Microsoft Edge instalado, sem baixar navegador.
+playwright==1.65.2

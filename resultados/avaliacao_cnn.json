@@ -1,0 +1,1272 @@
+{
+  "semente": 20261124,
+  "categorias": [
+    "house",
+    "tree",
+    "car",
+    "fish",
+    "circle",
+    "star",
+    "sun",
+    "umbrella",
+    "apple",
+    "flower",
+    "clock",
+    "bicycle"
+  ],
+  "divisao": {
+    "treino": 52800,
+    "validacao": 6720,
+    "teste": 8600
+  },
+  "negativas_treino": [
+    "banana",
+    "airplane",
+    "mug",
+    "face",
+    "angel",
+    "mermaid",
+    "dog",
+    "chair"
+  ],
+  "categorias_exclusivas_teste": [
+    "bear",
+    "guitar",
+    "t-shirt"
+  ],
+  "historico": {
+    "accuracy": [
+      0.6955302953720093,
+      0.8425378799438477,
+      0.8735984563827515,
+      0.8900757431983948,
+      0.9014772772789001,
+      0.908352255821228,
+      0.9129166603088379,
+      0.9210416674613953,
+      0.9237499833106995,
+      0.9291287660598755,
+      0.9310227036476135,
+      0.9434469938278198,
+      0.9483522772789001,
+      0.9485985040664673,
+      0.9560795426368713
+    ],
+    "loss": [
+      0.964909017086029,
+      0.5478335618972778,
+      0.4485177993774414,
+      0.39929643273353577,
+      0.3643818795681,
+      0.33634480834007263,
+      0.3198004961013794,
+      0.2938738763332367,
+      0.28286242485046387,
+      0.266777366399765,
+      0.25743231177330017,
+      0.21562747657299042,
+      0.20047879219055176,
+      0.19564412534236908,
+      0.17232125997543335
+    ],
+    "val_accuracy": [
+      0.8614583611488342,
+      0.8919642567634583,
+      0.9110119342803955,
+      0.9171130657196045,
+      0.9193452596664429,
+      0.9242559671401978,
+      0.9264881014823914,
+      0.9263392686843872,
+      0.9296131134033203,
+      0.929315447807312,
+      0.9270833134651184,
+      0.9360119104385376,
+      0.9363095164299011,
+      0.9334821701049805,
+      0.9376488327980042
+    ],
+    "val_loss": [
+      0.47353821992874146,
+      0.38374781608581543,
+      0.32743722200393677,
+      0.3022705912590027,
+      0.2965050935745239,
+      0.2918655276298523,
+      0.2920660674571991,
+      0.2900277078151703,
+      0.2784641981124878,
+      0.29290568828582764,
+      0.2957468330860138,
+      0.27605101466178894,
+      0.2806081175804138,
+      0.2879520058631897,
+      0.28389620780944824
+    ],
+    "learning_rate": [
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0005000000237487257,
+      0.0005000000237487257,
+      0.0005000000237487257,
+      0.0002500000118743628
+    ]
+  },
+  "parametros_rede": 170109,
+  "calibracao": {
+    "nll_antes": 0.2376694232225418,
+    "nll_depois": 0.2216818117681781
+  },
+  "temperatura": 1.3779825443987817,
+  "politica": {
+    "confianca": 0.5,
+    "margem": 0.1,
+    "densidade_minima": 0.01,
+    "densidade_maxima": 0.7,
+    "distancia_maxima": 2.0,
+    "desconhecida_maxima": 0.3
+  },
+  "candidatos_validacao": [
+    {
+      "politica": {
+        "confianca": 0.5,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.909375,
+      "rejeicao": 0.9802083333333333,
+      "objetivo": 0.9447916666666667
+    },
+    {
+      "politica": {
+        "confianca": 0.5,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.9220833333333334,
+      "rejeicao": 0.9708333333333333,
+      "objetivo": 0.9464583333333334
+    },
+    {
+      "politica": {
+        "confianca": 0.5,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.92625,
+      "rejeicao": 0.959375,
+      "objetivo": 0.9428125
+    },
+    {
+      "politica": {
+        "confianca": 0.5,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.9064583333333334,
+      "rejeicao": 0.9807291666666667,
+      "objetivo": 0.94359375
+    },
+    {
+      "politica": {
+        "confianca": 0.5,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.9189583333333333,
+      "rejeicao": 0.9713541666666666,
+      "objetivo": 0.9451562499999999
+    },
+    {
+      "politica": {
+        "confianca": 0.5,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.923125,
+      "rejeicao": 0.9598958333333333,
+      "objetivo": 0.9415104166666666
+    },
+    {
+      "politica": {
+        "confianca": 0.6,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.9020833333333333,
+      "rejeicao": 0.98125,
+      "objetivo": 0.9416666666666667
+    },
+    {
+      "politica": {
+        "confianca": 0.6,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.911875,
+      "rejeicao": 0.9744791666666667,
+      "objetivo": 0.9431770833333333
+    },
+    {
+      "politica": {
+        "confianca": 0.6,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.9141666666666667,
+      "rejeicao": 0.9697916666666667,
+      "objetivo": 0.9419791666666667
+    },
+    {
+      "politica": {
+        "confianca": 0.6,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.9020833333333333,
+      "rejeicao": 0.98125,
+      "objetivo": 0.9416666666666667
+    },
+    {
+      "politica": {
+        "confianca": 0.6,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.911875,
+      "rejeicao": 0.9744791666666667,
+      "objetivo": 0.9431770833333333
+    },
+    {
+      "politica": {
+        "confianca": 0.6,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.9141666666666667,
+      "rejeicao": 0.9697916666666667,
+      "objetivo": 0.9419791666666667
+    },
+    {
+      "politica": {
+        "confianca": 0.7,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.89625,
+      "rejeicao": 0.9817708333333334,
+      "objetivo": 0.9390104166666666
+    },
+    {
+      "politica": {
+        "confianca": 0.7,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.9041666666666667,
+      "rejeicao": 0.9765625,
+      "objetivo": 0.9403645833333334
+    },
+    {
+      "politica": {
+        "confianca": 0.7,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.9041666666666667,
+      "rejeicao": 0.9765625,
+      "objetivo": 0.9403645833333334
+    },
+    {
+      "politica": {
+        "confianca": 0.7,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.89625,
+      "rejeicao": 0.9817708333333334,
+      "objetivo": 0.9390104166666666
+    },
+    {
+      "politica": {
+        "confianca": 0.7,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.9041666666666667,
+      "rejeicao": 0.9765625,
+      "objetivo": 0.9403645833333334
+    },
+    {
+      "politica": {
+        "confianca": 0.7,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.9041666666666667,
+      "rejeicao": 0.9765625,
+      "objetivo": 0.9403645833333334
+    },
+    {
+      "politica": {
+        "confianca": 0.8,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.8864583333333333,
+      "rejeicao": 0.9859375,
+      "objetivo": 0.9361979166666667
+    },
+    {
+      "politica": {
+        "confianca": 0.8,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.8883333333333333,
+      "rejeicao": 0.9838541666666667,
+      "objetivo": 0.93609375
+    },
+    {
+      "politica": {
+        "confianca": 0.8,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.8883333333333333,
+      "rejeicao": 0.9838541666666667,
+      "objetivo": 0.93609375
+    },
+    {
+      "politica": {
+        "confianca": 0.8,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.8864583333333333,
+      "rejeicao": 0.9859375,
+      "objetivo": 0.9361979166666667
+    },
+    {
+      "politica": {
+        "confianca": 0.8,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.8883333333333333,
+      "rejeicao": 0.9838541666666667,
+      "objetivo": 0.93609375
+    },
+    {
+      "politica": {
+        "confianca": 0.8,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.8883333333333333,
+      "rejeicao": 0.9838541666666667,
+      "objetivo": 0.93609375
+    },
+    {
+      "politica": {
+        "confianca": 0.9,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.8552083333333333,
+      "rejeicao": 0.9895833333333334,
+      "objetivo": 0.9223958333333333
+    },
+    {
+      "politica": {
+        "confianca": 0.9,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.8552083333333333,
+      "rejeicao": 0.9895833333333334,
+      "objetivo": 0.9223958333333333
+    },
+    {
+      "politica": {
+        "confianca": 0.9,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.8552083333333333,
+      "rejeicao": 0.9895833333333334,
+      "objetivo": 0.9223958333333333
+    },
+    {
+      "politica": {
+        "confianca": 0.9,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.8552083333333333,
+      "rejeicao": 0.9895833333333334,
+      "objetivo": 0.9223958333333333
+    },
+    {
+      "politica": {
+        "confianca": 0.9,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.8552083333333333,
+      "rejeicao": 0.9895833333333334,
+      "objetivo": 0.9223958333333333
+    },
+    {
+      "politica": {
+        "confianca": 0.9,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.8552083333333333,
+      "rejeicao": 0.9895833333333334,
+      "objetivo": 0.9223958333333333
+    },
+    {
+      "politica": {
+        "confianca": 0.95,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.8189583333333333,
+      "rejeicao": 0.99375,
+      "objetivo": 0.9063541666666667
+    },
+    {
+      "politica": {
+        "confianca": 0.95,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.8189583333333333,
+      "rejeicao": 0.99375,
+      "objetivo": 0.9063541666666667
+    },
+    {
+      "politica": {
+        "confianca": 0.95,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.8189583333333333,
+      "rejeicao": 0.99375,
+      "objetivo": 0.9063541666666667
+    },
+    {
+      "politica": {
+        "confianca": 0.95,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.8189583333333333,
+      "rejeicao": 0.99375,
+      "objetivo": 0.9063541666666667
+    },
+    {
+      "politica": {
+        "confianca": 0.95,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.8189583333333333,
+      "rejeicao": 0.99375,
+      "objetivo": 0.9063541666666667
+    },
+    {
+      "politica": {
+        "confianca": 0.95,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.8189583333333333,
+      "rejeicao": 0.99375,
+      "objetivo": 0.9063541666666667
+    }
+  ],
+  "validacao": {
+    "total_conhecidos": 4800,
+    "acuracia_sem_rejeicao": 0.9535416666666666,
+    "acuracia_todos_validos": 0.9220833333333334,
+    "acuracia_entre_aceitas": 0.9815923708139277,
+    "aceitas": 4509,
+    "abstencoes": 291,
+    "total_desconhecidos": 1920,
+    "taxa_rejeicao_desconhecidos": 0.9708333333333333,
+    "rejeicao_por_tipo": {
+      "airplane": {
+        "total": 200,
+        "rejeitados": 192,
+        "taxa": 0.96
+      },
+      "angel": {
+        "total": 200,
+        "rejeitados": 189,
+        "taxa": 0.945
+      },
+      "banana": {
+        "total": 200,
+        "rejeitados": 200,
+        "taxa": 1.0
+      },
+      "chair": {
+        "total": 200,
+        "rejeitados": 197,
+        "taxa": 0.985
+      },
+      "dog": {
+        "total": 200,
+        "rejeitados": 185,
+        "taxa": 0.925
+      },
+      "espiral": {
+        "total": 80,
+        "rejeitados": 80,
+        "taxa": 1.0
+      },
+      "face": {
+        "total": 200,
+        "rejeitados": 192,
+        "taxa": 0.96
+      },
+      "incompleto": {
+        "total": 80,
+        "rejeitados": 80,
+        "taxa": 1.0
+      },
+      "linhas_cruzadas": {
+        "total": 80,
+        "rejeitados": 77,
+        "taxa": 0.9625
+      },
+      "mermaid": {
+        "total": 200,
+        "rejeitados": 195,
+        "taxa": 0.975
+      },
+      "mug": {
+        "total": 200,
+        "rejeitados": 197,
+        "taxa": 0.985
+      },
+      "rabisco": {
+        "total": 80,
+        "rejeitados": 80,
+        "taxa": 1.0
+      }
+    },
+    "taxa_rejeicao_categorias_ineditas": null
+  },
+  "teste_pareado": {
+    "mlp": {
+      "total_conhecidos": 6000,
+      "acuracia_sem_rejeicao": 0.8163333333333334,
+      "acuracia_todos_validos": 0.7043333333333334,
+      "acuracia_entre_aceitas": 0.9139273356401384,
+      "aceitas": 4624,
+      "abstencoes": 1376,
+      "total_desconhecidos": 2600,
+      "taxa_rejeicao_desconhecidos": 0.6253846153846154,
+      "rejeicao_por_tipo": {
+        "airplane": {
+          "total": 200,
+          "rejeitados": 103,
+          "taxa": 0.515
+        },
+        "angel": {
+          "total": 200,
+          "rejeitados": 145,
+          "taxa": 0.725
+        },
+        "banana": {
+          "total": 200,
+          "rejeitados": 113,
+          "taxa": 0.565
+        },
+        "bear": {
+          "total": 200,
+          "rejeitados": 113,
+          "taxa": 0.565
+        },
+        "chair": {
+          "total": 200,
+          "rejeitados": 121,
+          "taxa": 0.605
+        },
+        "dog": {
+          "total": 200,
+          "rejeitados": 123,
+          "taxa": 0.615
+        },
+        "espiral": {
+          "total": 100,
+          "rejeitados": 64,
+          "taxa": 0.64
+        },
+        "face": {
+          "total": 200,
+          "rejeitados": 121,
+          "taxa": 0.605
+        },
+        "guitar": {
+          "total": 200,
+          "rejeitados": 129,
+          "taxa": 0.645
+        },
+        "incompleto": {
+          "total": 100,
+          "rejeitados": 96,
+          "taxa": 0.96
+        },
+        "linhas_cruzadas": {
+          "total": 100,
+          "rejeitados": 87,
+          "taxa": 0.87
+        },
+        "mermaid": {
+          "total": 200,
+          "rejeitados": 116,
+          "taxa": 0.58
+        },
+        "mug": {
+          "total": 200,
+          "rejeitados": 128,
+          "taxa": 0.64
+        },
+        "rabisco": {
+          "total": 100,
+          "rejeitados": 67,
+          "taxa": 0.67
+        },
+        "t-shirt": {
+          "total": 200,
+          "rejeitados": 100,
+          "taxa": 0.5
+        }
+      },
+      "taxa_rejeicao_categorias_ineditas": 0.57
+    },
+    "cnn": {
+      "total_conhecidos": 6000,
+      "acuracia_sem_rejeicao": 0.9511666666666667,
+      "acuracia_todos_validos": 0.9201666666666667,
+      "acuracia_entre_aceitas": 0.9795954577714692,
+      "aceitas": 5636,
+      "abstencoes": 364,
+      "total_desconhecidos": 2600,
+      "taxa_rejeicao_desconhecidos": 0.9284615384615384,
+      "rejeicao_por_tipo": {
+        "airplane": {
+          "total": 200,
+          "rejeitados": 182,
+          "taxa": 0.91
+        },
+        "angel": {
+          "total": 200,
+          "rejeitados": 188,
+          "taxa": 0.94
+        },
+        "banana": {
+          "total": 200,
+          "rejeitados": 197,
+          "taxa": 0.985
+        },
+        "bear": {
+          "total": 200,
+          "rejeitados": 166,
+          "taxa": 0.83
+        },
+        "chair": {
+          "total": 200,
+          "rejeitados": 200,
+          "taxa": 1.0
+        },
+        "dog": {
+          "total": 200,
+          "rejeitados": 182,
+          "taxa": 0.91
+        },
+        "espiral": {
+          "total": 100,
+          "rejeitados": 100,
+          "taxa": 1.0
+        },
+        "face": {
+          "total": 200,
+          "rejeitados": 188,
+          "taxa": 0.94
+        },
+        "guitar": {
+          "total": 200,
+          "rejeitados": 196,
+          "taxa": 0.98
+        },
+        "incompleto": {
+          "total": 100,
+          "rejeitados": 100,
+          "taxa": 1.0
+        },
+        "linhas_cruzadas": {
+          "total": 100,
+          "rejeitados": 97,
+          "taxa": 0.97
+        },
+        "mermaid": {
+          "total": 200,
+          "rejeitados": 194,
+          "taxa": 0.97
+        },
+        "mug": {
+          "total": 200,
+          "rejeitados": 191,
+          "taxa": 0.955
+        },
+        "rabisco": {
+          "total": 100,
+          "rejeitados": 93,
+          "taxa": 0.93
+        },
+        "t-shirt": {
+          "total": 200,
+          "rejeitados": 140,
+          "taxa": 0.7
+        }
+      },
+      "taxa_rejeicao_categorias_ineditas": 0.8366666666666666
+    }
+  },
+  "cnn_melhor_nos_dois_criterios": true,
+  "matriz_sem_rejeicao": [
+    [
+      488,
+      1,
+      0,
+      2,
+      0,
+      3,
+      0,
+      0,
+      0,
+      1,
+      1,
+      4
+    ],
+    [
+      1,
+      479,
+      0,
+      1,
+      0,
+      4,
+      1,
+      2,
+      0,
+      11,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      471,
+      9,
+      1,
+      2,
+      3,
+      0,
+      1,
+      1,
+      1,
+      10
+    ],
+    [
+      1,
+      0,
+      1,
+      486,
+      1,
+      3,
+      1,
+      1,
+      1,
+      2,
+      1,
+      2
+    ],
+    [
+      1,
+      0,
+      1,
+      6,
+      470,
+      0,
+      2,
+      1,
+      5,
+      3,
+      8,
+      3
+    ],
+    [
+      1,
+      1,
+      3,
+      5,
+      0,
+      474,
+      7,
+      0,
+      1,
+      1,
+      1,
+      6
+    ],
+    [
+      0,
+      1,
+      0,
+      1,
+      0,
+      15,
+      475,
+      0,
+      3,
+      5,
+      0,
+      0
+    ],
+    [
+      2,
+      7,
+      1,
+      4,
+      2,
+      2,
+      3,
+      469,
+      0,
+      9,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      9,
+      4,
+      0,
+      1,
+      2,
+      471,
+      0,
+      5,
+      8
+    ],
+    [
+      0,
+      20,
+      1,
+      5,
+      0,
+      8,
+      0,
+      4,
+      3,
+      455,
+      1,
+      3
+    ],
+    [
+      1,
+      0,
+      1,
+      4,
+      3,
+      0,
+      1,
+      0,
+      6,
+      0,
+      483,
+      1
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      0,
+      3,
+      0,
+      1,
+      3,
+      1,
+      0,
+      486
+    ]
+  ],
+  "matriz_com_abstencoes": [
+    [
+      470,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      27
+    ],
+    [
+      1,
+      453,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      8,
+      0,
+      0,
+      36
+    ],
+    [
+      0,
+      0,
+      456,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      6,
+      35
+    ],
+    [
+      1,
+      0,
+      0,
+      470,
+      1,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      25
+    ],
+    [
+      0,
+      0,
+      1,
+      2,
+      466,
+      0,
+      0,
+      0,
+      1,
+      1,
+      4,
+      3,
+      22
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      452,
+      4,
+      0,
+      0,
+      0,
+      0,
+      2,
+      41
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      469,
+      0,
+      1,
+      4,
+      0,
+      0,
+      18
+    ],
+    [
+      1,
+      4,
+      0,
+      0,
+      1,
+      0,
+      0,
+      457,
+      0,
+      2,
+      0,
+      0,
+      35
+    ],
+    [
+      0,
+      0,
+      0,
+      4,
+      2,
+      0,
+      0,
+      0,
+      463,
+      0,
+      3,
+      4,
+      24
+    ],
+    [
+      0,
+      13,
+      0,
+      0,
+      0,
+      3,
+      0,
+      3,
+      1,
+      419,
+      1,
+      1,
+      59
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      3,
+      0,
+      1,
+      0,
+      3,
+      0,
+      467,
+      1,
+      23
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      479,
+      19
+    ]
+  ],
+  "colunas_matriz_abstencoes": [
+    "house",
+    "tree",
+    "car",
+    "fish",
+    "circle",
+    "star",
+    "sun",
+    "umbrella",
+    "apple",
+    "flower",
+    "clock",
+    "bicycle",
+    "abstencao"
+  ],
+  "confusoes_sem_rejeicao": [
+    {
+      "correta": "flower",
+      "prevista": "tree",
+      "quantidade": 20
+    },
+    {
+      "correta": "sun",
+      "prevista": "star",
+      "quantidade": 15
+    },
+    {
+      "correta": "tree",
+      "prevista": "flower",
+      "quantidade": 11
+    },
+    {
+      "correta": "car",
+      "prevista": "bicycle",
+      "quantidade": 10
+    },
+    {
+      "correta": "car",
+      "prevista": "fish",
+      "quantidade": 9
+    },
+    {
+      "correta": "umbrella",
+      "prevista": "flower",
+      "quantidade": 9
+    },
+    {
+      "correta": "apple",
+      "prevista": "fish",
+      "quantidade": 9
+    },
+    {
+      "correta": "circle",
+      "prevista": "clock",
+      "quantidade": 8
+    }
+  ],
+  "segundos": 479.5,
+  "keras": "3.15.1",
+  "nota": "Todos os desenhos da comparação são diferentes do experimento anterior. Nenhum desenho humano ao vivo foi gerado."
+}

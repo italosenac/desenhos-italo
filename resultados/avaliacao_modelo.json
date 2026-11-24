@@ -1,0 +1,651 @@
+{
+  "semente": 42,
+  "categorias": [
+    "house",
+    "tree",
+    "car",
+    "fish",
+    "circle",
+    "star",
+    "sun",
+    "umbrella",
+    "apple",
+    "flower",
+    "clock",
+    "bicycle"
+  ],
+  "exemplos_por_categoria": 2000,
+  "neuronios": 64,
+  "divisao": {
+    "treino": 16800,
+    "validacao": 3600,
+    "teste": 3600
+  },
+  "iteracoes": 100,
+  "perda_final": 0.009466577702689738,
+  "avisos_treinamento": [
+    "Stochastic Optimizer: Maximum iterations (100) reached and the optimization hasn't converged yet."
+  ],
+  "politica_inicial": {
+    "confianca": 0.8,
+    "margem": 0.1,
+    "densidade_minima": 0.01,
+    "densidade_maxima": 0.65,
+    "distancia_maxima": 2.0
+  },
+  "politica_ajustada": {
+    "confianca": 0.95,
+    "margem": 0.1,
+    "densidade_minima": 0.1326466836734694,
+    "densidade_maxima": 0.40561224489795916,
+    "distancia_maxima": 0.35478616271700175
+  },
+  "criterio_selecao": "Média entre acerto sobre TODOS os conhecidos e rejeição de desconhecidos na validação.",
+  "validacao": {
+    "inicial": {
+      "total_conhecidos": 3600,
+      "acuracia_sem_rejeicao": 0.8213888888888888,
+      "acuracia_todos_validos": 0.7802777777777777,
+      "acuracia_entre_aceitas": 0.8667078062326442,
+      "aceitas": 3241,
+      "abstencoes": 359,
+      "total_desconhecidos": 920,
+      "taxa_rejeicao_desconhecidos": 0.30217391304347824,
+      "rejeicao_por_tipo": {
+        "airplane": {
+          "total": 200,
+          "rejeitados": 55,
+          "taxa": 0.275
+        },
+        "banana": {
+          "total": 200,
+          "rejeitados": 58,
+          "taxa": 0.29
+        },
+        "espiral": {
+          "total": 80,
+          "rejeitados": 29,
+          "taxa": 0.3625
+        },
+        "incompleto": {
+          "total": 80,
+          "rejeitados": 28,
+          "taxa": 0.35
+        },
+        "linhas_cruzadas": {
+          "total": 80,
+          "rejeitados": 33,
+          "taxa": 0.4125
+        },
+        "mug": {
+          "total": 200,
+          "rejeitados": 46,
+          "taxa": 0.23
+        },
+        "rabisco": {
+          "total": 80,
+          "rejeitados": 29,
+          "taxa": 0.3625
+        }
+      }
+    },
+    "ajustada": {
+      "total_conhecidos": 3600,
+      "acuracia_sem_rejeicao": 0.8213888888888888,
+      "acuracia_todos_validos": 0.7163888888888889,
+      "acuracia_entre_aceitas": 0.9187744923405772,
+      "aceitas": 2807,
+      "abstencoes": 793,
+      "total_desconhecidos": 920,
+      "taxa_rejeicao_desconhecidos": 0.6217391304347826,
+      "rejeicao_por_tipo": {
+        "airplane": {
+          "total": 200,
+          "rejeitados": 99,
+          "taxa": 0.495
+        },
+        "banana": {
+          "total": 200,
+          "rejeitados": 110,
+          "taxa": 0.55
+        },
+        "espiral": {
+          "total": 80,
+          "rejeitados": 54,
+          "taxa": 0.675
+        },
+        "incompleto": {
+          "total": 80,
+          "rejeitados": 78,
+          "taxa": 0.975
+        },
+        "linhas_cruzadas": {
+          "total": 80,
+          "rejeitados": 67,
+          "taxa": 0.8375
+        },
+        "mug": {
+          "total": 200,
+          "rejeitados": 111,
+          "taxa": 0.555
+        },
+        "rabisco": {
+          "total": 80,
+          "rejeitados": 53,
+          "taxa": 0.6625
+        }
+      }
+    }
+  },
+  "teste": {
+    "inicial": {
+      "total_conhecidos": 3600,
+      "acuracia_sem_rejeicao": 0.8244444444444444,
+      "acuracia_todos_validos": 0.7905555555555556,
+      "acuracia_entre_aceitas": 0.8676829268292683,
+      "aceitas": 3280,
+      "abstencoes": 320,
+      "total_desconhecidos": 920,
+      "taxa_rejeicao_desconhecidos": 0.3423913043478261,
+      "rejeicao_por_tipo": {
+        "airplane": {
+          "total": 200,
+          "rejeitados": 53,
+          "taxa": 0.265
+        },
+        "banana": {
+          "total": 200,
+          "rejeitados": 68,
+          "taxa": 0.34
+        },
+        "espiral": {
+          "total": 80,
+          "rejeitados": 28,
+          "taxa": 0.35
+        },
+        "incompleto": {
+          "total": 80,
+          "rejeitados": 26,
+          "taxa": 0.325
+        },
+        "linhas_cruzadas": {
+          "total": 80,
+          "rejeitados": 35,
+          "taxa": 0.4375
+        },
+        "mug": {
+          "total": 200,
+          "rejeitados": 62,
+          "taxa": 0.31
+        },
+        "rabisco": {
+          "total": 80,
+          "rejeitados": 43,
+          "taxa": 0.5375
+        }
+      }
+    },
+    "ajustada": {
+      "total_conhecidos": 3600,
+      "acuracia_sem_rejeicao": 0.8244444444444444,
+      "acuracia_todos_validos": 0.7166666666666667,
+      "acuracia_entre_aceitas": 0.9148936170212766,
+      "aceitas": 2820,
+      "abstencoes": 780,
+      "total_desconhecidos": 920,
+      "taxa_rejeicao_desconhecidos": 0.6532608695652173,
+      "rejeicao_por_tipo": {
+        "airplane": {
+          "total": 200,
+          "rejeitados": 107,
+          "taxa": 0.535
+        },
+        "banana": {
+          "total": 200,
+          "rejeitados": 123,
+          "taxa": 0.615
+        },
+        "espiral": {
+          "total": 80,
+          "rejeitados": 51,
+          "taxa": 0.6375
+        },
+        "incompleto": {
+          "total": 80,
+          "rejeitados": 76,
+          "taxa": 0.95
+        },
+        "linhas_cruzadas": {
+          "total": 80,
+          "rejeitados": 59,
+          "taxa": 0.7375
+        },
+        "mug": {
+          "total": 200,
+          "rejeitados": 124,
+          "taxa": 0.62
+        },
+        "rabisco": {
+          "total": 80,
+          "rejeitados": 61,
+          "taxa": 0.7625
+        }
+      }
+    }
+  },
+  "confusoes_sem_rejeicao": [
+    {
+      "correta": "star",
+      "prevista": "sun",
+      "quantidade": 39
+    },
+    {
+      "correta": "sun",
+      "prevista": "star",
+      "quantidade": 30
+    },
+    {
+      "correta": "flower",
+      "prevista": "tree",
+      "quantidade": 28
+    },
+    {
+      "correta": "tree",
+      "prevista": "flower",
+      "quantidade": 23
+    },
+    {
+      "correta": "flower",
+      "prevista": "umbrella",
+      "quantidade": 19
+    },
+    {
+      "correta": "fish",
+      "prevista": "car",
+      "quantidade": 18
+    },
+    {
+      "correta": "tree",
+      "prevista": "umbrella",
+      "quantidade": 17
+    },
+    {
+      "correta": "car",
+      "prevista": "bicycle",
+      "quantidade": 15
+    }
+  ],
+  "matriz_sem_rejeicao": [
+    [
+      260,
+      4,
+      5,
+      2,
+      2,
+      5,
+      2,
+      3,
+      9,
+      0,
+      5,
+      3
+    ],
+    [
+      6,
+      241,
+      3,
+      1,
+      0,
+      5,
+      3,
+      17,
+      0,
+      23,
+      0,
+      1
+    ],
+    [
+      1,
+      4,
+      261,
+      6,
+      2,
+      4,
+      3,
+      1,
+      1,
+      1,
+      1,
+      15
+    ],
+    [
+      4,
+      2,
+      18,
+      249,
+      4,
+      7,
+      3,
+      1,
+      2,
+      5,
+      1,
+      4
+    ],
+    [
+      1,
+      0,
+      1,
+      6,
+      266,
+      3,
+      4,
+      2,
+      9,
+      0,
+      6,
+      2
+    ],
+    [
+      5,
+      5,
+      1,
+      4,
+      4,
+      215,
+      39,
+      4,
+      7,
+      7,
+      0,
+      9
+    ],
+    [
+      5,
+      10,
+      7,
+      7,
+      8,
+      30,
+      212,
+      3,
+      3,
+      8,
+      5,
+      2
+    ],
+    [
+      1,
+      11,
+      3,
+      0,
+      1,
+      5,
+      3,
+      261,
+      0,
+      11,
+      3,
+      1
+    ],
+    [
+      4,
+      0,
+      1,
+      1,
+      10,
+      1,
+      3,
+      2,
+      263,
+      1,
+      11,
+      3
+    ],
+    [
+      3,
+      28,
+      3,
+      4,
+      0,
+      9,
+      10,
+      19,
+      2,
+      218,
+      4,
+      0
+    ],
+    [
+      3,
+      0,
+      7,
+      0,
+      12,
+      1,
+      0,
+      1,
+      5,
+      4,
+      267,
+      0
+    ],
+    [
+      1,
+      3,
+      15,
+      9,
+      2,
+      3,
+      6,
+      1,
+      3,
+      2,
+      0,
+      255
+    ]
+  ],
+  "matriz_com_abstencoes": [
+    [
+      228,
+      1,
+      1,
+      1,
+      1,
+      5,
+      1,
+      1,
+      4,
+      0,
+      1,
+      1,
+      55
+    ],
+    [
+      1,
+      204,
+      1,
+      0,
+      0,
+      2,
+      0,
+      10,
+      0,
+      12,
+      0,
+      0,
+      70
+    ],
+    [
+      0,
+      0,
+      229,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      6,
+      62
+    ],
+    [
+      1,
+      1,
+      9,
+      219,
+      1,
+      5,
+      2,
+      0,
+      0,
+      1,
+      0,
+      2,
+      59
+    ],
+    [
+      1,
+      0,
+      0,
+      3,
+      242,
+      1,
+      1,
+      2,
+      2,
+      0,
+      0,
+      2,
+      46
+    ],
+    [
+      2,
+      1,
+      1,
+      2,
+      0,
+      174,
+      22,
+      2,
+      0,
+      3,
+      0,
+      3,
+      90
+    ],
+    [
+      2,
+      5,
+      4,
+      0,
+      1,
+      15,
+      161,
+      1,
+      3,
+      3,
+      1,
+      1,
+      103
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      1,
+      246,
+      0,
+      10,
+      1,
+      1,
+      37
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      5,
+      0,
+      2,
+      1,
+      247,
+      0,
+      3,
+      1,
+      39
+    ],
+    [
+      0,
+      12,
+      0,
+      1,
+      0,
+      1,
+      2,
+      9,
+      0,
+      167,
+      1,
+      0,
+      107
+    ],
+    [
+      2,
+      0,
+      1,
+      0,
+      9,
+      1,
+      0,
+      0,
+      1,
+      1,
+      247,
+      0,
+      38
+    ],
+    [
+      0,
+      0,
+      5,
+      3,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      216,
+      74
+    ]
+  ],
+  "colunas_matriz_abstencoes": [
+    "house",
+    "tree",
+    "car",
+    "fish",
+    "circle",
+    "star",
+    "sun",
+    "umbrella",
+    "apple",
+    "flower",
+    "clock",
+    "bicycle",
+    "abstencao"
+  ],
+  "segundos_preparacao_e_treinamento": 59.6,
+  "versoes": {
+    "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.5.5",
+    "sklearn": "1.9.1"
+  }
+}

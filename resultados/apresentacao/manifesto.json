@@ -1,0 +1,337 @@
+{
+  "modelo": "modelo_cnn14.keras",
+  "casos": [
+    {
+      "numero": 1,
+      "categoria_correta": "house",
+      "indice_teste": 0,
+      "origem": "Quick, Draw! · desenho humano da base",
+      "criterio_selecao": "Primeiro exemplo da classe no teste",
+      "resultado_api": {
+        "aceita": true,
+        "categoria_prevista": "house",
+        "confianca": 0.9999723434448242,
+        "id": 1,
+        "mensagem": "Acho que você desenhou: Casa."
+      }
+    },
+    {
+      "numero": 2,
+      "categoria_correta": "tree",
+      "indice_teste": 500,
+      "origem": "Quick, Draw! · desenho humano da base",
+      "criterio_selecao": "Primeiro exemplo da classe no teste",
+      "resultado_api": {
+        "aceita": true,
+        "categoria_prevista": "flower",
+        "confianca": 0.5968873500823975,
+        "id": 2,
+        "mensagem": "Acho que você desenhou: Flor."
+      }
+    },
+    {
+      "numero": 3,
+      "categoria_correta": "car",
+      "indice_teste": 1000,
+      "origem": "Quick, Draw! · desenho humano da base",
+      "criterio_selecao": "Primeiro exemplo da classe no teste",
+      "resultado_api": {
+        "aceita": true,
+        "categoria_prevista": "car",
+        "confianca": 0.9981656670570374,
+        "id": 3,
+        "mensagem": "Acho que você desenhou: Carro."
+      }
+    },
+    {
+      "numero": 4,
+      "categoria_correta": "fish",
+      "indice_teste": 1500,
+      "origem": "Quick, Draw! · desenho humano da base",
+      "criterio_selecao": "Primeiro exemplo da classe no teste",
+      "resultado_api": {
+        "aceita": false,
+        "categoria_prevista": "fish",
+        "confianca": 0.33789047598838806,
+        "id": 4,
+        "mensagem": "Não sei o que você desenhou."
+      }
+    },
+    {
+      "numero": 5,
+      "categoria_correta": "circle",
+      "indice_teste": 2000,
+      "origem": "Quick, Draw! · desenho humano da base",
+      "criterio_selecao": "Primeiro exemplo da classe no teste",
+      "resultado_api": {
+        "aceita": true,
+        "categoria_prevista": "circle",
+        "confianca": 0.9566776752471924,
+        "id": 5,
+        "mensagem": "Acho que você desenhou: Círculo."
+      }
+    },
+    {
+      "numero": 6,
+      "categoria_correta": "star",
+      "indice_teste": 2500,
+      "origem": "Quick, Draw! · desenho humano da base",
+      "criterio_selecao": "Primeiro exemplo da classe no teste",
+      "resultado_api": {
+        "aceita": true,
+        "categoria_prevista": "star",
+        "confianca": 0.9942417144775391,
+        "id": 6,
+        "mensagem": "Acho que você desenhou: Estrela."
+      }
+    },
+    {
+      "numero": 7,
+      "categoria_correta": "sun",
+      "indice_teste": 3000,
+      "origem": "Quick, Draw! · desenho humano da base",
+      "criterio_selecao": "Primeiro exemplo da classe no teste",
+      "resultado_api": {
+        "aceita": true,
+        "categoria_prevista": "sun",
+        "confianca": 0.9998233914375305,
+        "id": 7,
+        "mensagem": "Acho que você desenhou: Sol."
+      }
+    },
+    {
+      "numero": 8,
+      "categoria_correta": "umbrella",
+      "indice_teste": 3500,
+      "origem": "Quick, Draw! · desenho humano da base",
+      "criterio_selecao": "Primeiro exemplo da classe no teste",
+      "resultado_api": {
+        "aceita": true,
+        "categoria_prevista": "umbrella",
+        "confianca": 0.8231783509254456,
+        "id": 8,
+        "mensagem": "Acho que você desenhou: Guarda-chuva."
+      }
+    },
+    {
+      "numero": 9,
+      "categoria_correta": "apple",
+      "indice_teste": 4000,
+      "origem": "Quick, Draw! · desenho humano da base",
+      "criterio_selecao": "Primeiro exemplo da classe no teste",
+      "resultado_api": {
+        "aceita": true,
+        "categoria_prevista": "apple",
+        "confianca": 0.9991927742958069,
+        "id": 9,
+        "mensagem": "Acho que você desenhou: Maçã."
+      }
+    },
+    {
+      "numero": 10,
+      "categoria_correta": "flower",
+      "indice_teste": 4500,
+      "origem": "Quick, Draw! · desenho humano da base",
+      "criterio_selecao": "Primeiro exemplo da classe no teste",
+      "resultado_api": {
+        "aceita": true,
+        "categoria_prevista": "flower",
+        "confianca": 0.9967269897460938,
+        "id": 10,
+        "mensagem": "Acho que você desenhou: Flor."
+      }
+    },
+    {
+      "numero": 11,
+      "categoria_correta": "clock",
+      "indice_teste": 5000,
+      "origem": "Quick, Draw! · desenho humano da base",
+      "criterio_selecao": "Primeiro exemplo da classe no teste",
+      "resultado_api": {
+        "aceita": true,
+        "categoria_prevista": "clock",
+        "confianca": 0.9861043095588684,
+        "id": 11,
+        "mensagem": "Acho que você desenhou: Relógio."
+      }
+    },
+    {
+      "numero": 12,
+      "categoria_correta": "bicycle",
+      "indice_teste": 5500,
+      "origem": "Quick, Draw! · desenho humano da base",
+      "criterio_selecao": "Primeiro exemplo da classe no teste",
+      "resultado_api": {
+        "aceita": true,
+        "categoria_prevista": "bicycle",
+        "confianca": 0.9993651509284973,
+        "id": 12,
+        "mensagem": "Acho que você desenhou: Bicicleta."
+      }
+    },
+    {
+      "numero": 13,
+      "categoria_correta": "dog",
+      "indice_teste": 6000,
+      "origem": "Quick, Draw! · desenho humano da base",
+      "criterio_selecao": "Primeiro exemplo da classe no teste",
+      "resultado_api": {
+        "aceita": true,
+        "categoria_prevista": "car",
+        "confianca": 0.7010110020637512,
+        "id": 13,
+        "mensagem": "Acho que você desenhou: Carro."
+      }
+    },
+    {
+      "numero": 14,
+      "categoria_correta": "heart",
+      "indice_teste": 6500,
+      "origem": "Sintético próprio · coração",
+      "criterio_selecao": "Primeiro exemplo da classe no teste",
+      "resultado_api": {
+        "aceita": true,
+        "categoria_prevista": "heart",
+        "confianca": 0.999961256980896,
+        "id": 14,
+        "mensagem": "Acho que você desenhou: Coração."
+      }
+    },
+    {
+      "numero": 15,
+      "categoria_correta": "outro",
+      "indice_teste": 8400,
+      "origem": "Sintético próprio · desconhecido",
+      "criterio_selecao": "Exemplo de rabisco reservado para teste",
+      "resultado_api": {
+        "aceita": false,
+        "categoria_prevista": "star",
+        "confianca": 0.36928263306617737,
+        "id": 15,
+        "mensagem": "Não sei o que você desenhou."
+      }
+    },
+    {
+      "numero": 16,
+      "categoria_correta": "outro",
+      "indice_teste": 8600,
+      "origem": "Sintético próprio · desconhecido",
+      "criterio_selecao": "Exemplo de espiral reservado para teste",
+      "resultado_api": {
+        "aceita": false,
+        "categoria_prevista": "circle",
+        "confianca": 0.0019627432338893414,
+        "id": 16,
+        "mensagem": "Não sei o que você desenhou."
+      }
+    },
+    {
+      "numero": 17,
+      "categoria_correta": "outro",
+      "indice_teste": 9000,
+      "origem": "Quick, Draw! · desenho humano da base",
+      "criterio_selecao": "Exemplo de guitar reservado para teste",
+      "resultado_api": {
+        "aceita": false,
+        "categoria_prevista": "dog",
+        "confianca": 0.14905457198619843,
+        "id": 17,
+        "mensagem": "Não sei o que você desenhou."
+      }
+    },
+    {
+      "numero": 18,
+      "categoria_correta": "house",
+      "indice_teste": 440,
+      "origem": "Quick, Draw! · desenho humano da base",
+      "criterio_selecao": "Primeiro erro aceito no teste",
+      "resultado_api": {
+        "aceita": true,
+        "categoria_prevista": "car",
+        "confianca": 0.6298295855522156,
+        "id": 18,
+        "mensagem": "Acho que você desenhou: Carro."
+      }
+    },
+    {
+      "numero": 19,
+      "categoria_correta": "house",
+      "indice_teste": 37,
+      "origem": "Quick, Draw! · desenho humano da base",
+      "criterio_selecao": "Primeira abstenção em classe conhecida",
+      "resultado_api": {
+        "aceita": false,
+        "categoria_prevista": "house",
+        "confianca": 0.11995609104633331,
+        "id": 19,
+        "mensagem": "Não sei o que você desenhou."
+      }
+    },
+    {
+      "numero": 20,
+      "categoria_correta": "outro",
+      "indice_teste": 7032,
+      "origem": "Quick, Draw! · desenho humano da base",
+      "criterio_selecao": "Primeiro desconhecido aceito indevidamente",
+      "resultado_api": {
+        "aceita": false,
+        "categoria_prevista": "circle",
+        "confianca": 0.5515521168708801,
+        "id": 20,
+        "mensagem": "Não sei o que você desenhou."
+      }
+    },
+    {
+      "numero": 21,
+      "categoria_correta": "dog",
+      "indice_teste": 6008,
+      "origem": "Quick, Draw! · desenho humano da base",
+      "criterio_selecao": "Primeiro cachorro aceito corretamente no teste",
+      "resultado_api": {
+        "aceita": true,
+        "categoria_prevista": "dog",
+        "confianca": 0.9001418948173523,
+        "id": 21,
+        "mensagem": "Acho que você desenhou: Cachorro."
+      }
+    }
+  ],
+  "capturas_interface": {
+    "house": {
+      "aceita": true,
+      "categoria_prevista": "house",
+      "confianca": 0.9999723434448242,
+      "id": 22,
+      "mensagem": "Acho que você desenhou: Casa."
+    },
+    "dog": {
+      "aceita": true,
+      "categoria_prevista": "car",
+      "confianca": 0.7010110020637512,
+      "id": 23,
+      "mensagem": "Acho que você desenhou: Carro."
+    },
+    "heart": {
+      "aceita": true,
+      "categoria_prevista": "heart",
+      "confianca": 0.999961256980896,
+      "id": 24,
+      "mensagem": "Acho que você desenhou: Coração."
+    },
+    "outro": {
+      "aceita": false,
+      "categoria_prevista": "star",
+      "confianca": 0.36928263306617737,
+      "id": 25,
+      "mensagem": "Não sei o que você desenhou."
+    },
+    "dog_acerto": {
+      "aceita": true,
+      "categoria_prevista": "dog",
+      "confianca": 0.9001418948173523,
+      "id": 26,
+      "mensagem": "Acho que você desenhou: Cachorro."
+    }
+  },
+  "nota": "Exemplos preparados; não medem taxa humana ao vivo. Cartões e capturas geram tentativas reais no banco separado, todas de origem simulada."
+}

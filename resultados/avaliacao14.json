@@ -1,0 +1,1073 @@
+{
+  "categorias": [
+    "house",
+    "tree",
+    "car",
+    "fish",
+    "circle",
+    "star",
+    "sun",
+    "umbrella",
+    "apple",
+    "flower",
+    "clock",
+    "bicycle",
+    "dog",
+    "heart"
+  ],
+  "semente": 20261125,
+  "divisao": {
+    "treino": 58600,
+    "validacao": 7320,
+    "teste": 9400
+  },
+  "teste": {
+    "total_conhecidos": 7000,
+    "acuracia_sem_rejeicao": 0.9402857142857143,
+    "acuracia_todos_validos": 0.9015714285714286,
+    "acuracia_entre_aceitas": 0.9734690729600494,
+    "aceitas": 6483,
+    "abstencoes": 517,
+    "total_desconhecidos": 2400,
+    "taxa_rejeicao_desconhecidos": 0.8766666666666667,
+    "rejeicao_por_tipo": {
+      "airplane": {
+        "total": 200,
+        "rejeitados": 189,
+        "taxa": 0.945
+      },
+      "angel": {
+        "total": 200,
+        "rejeitados": 189,
+        "taxa": 0.945
+      },
+      "banana": {
+        "total": 200,
+        "rejeitados": 196,
+        "taxa": 0.98
+      },
+      "bear": {
+        "total": 200,
+        "rejeitados": 116,
+        "taxa": 0.58
+      },
+      "chair": {
+        "total": 200,
+        "rejeitados": 194,
+        "taxa": 0.97
+      },
+      "espiral": {
+        "total": 100,
+        "rejeitados": 100,
+        "taxa": 1.0
+      },
+      "face": {
+        "total": 200,
+        "rejeitados": 193,
+        "taxa": 0.965
+      },
+      "guitar": {
+        "total": 200,
+        "rejeitados": 177,
+        "taxa": 0.885
+      },
+      "incompleto": {
+        "total": 100,
+        "rejeitados": 100,
+        "taxa": 1.0
+      },
+      "linhas_cruzadas": {
+        "total": 100,
+        "rejeitados": 96,
+        "taxa": 0.96
+      },
+      "mermaid": {
+        "total": 200,
+        "rejeitados": 189,
+        "taxa": 0.945
+      },
+      "mug": {
+        "total": 200,
+        "rejeitados": 196,
+        "taxa": 0.98
+      },
+      "rabisco": {
+        "total": 100,
+        "rejeitados": 94,
+        "taxa": 0.94
+      },
+      "t-shirt": {
+        "total": 200,
+        "rejeitados": 75,
+        "taxa": 0.375
+      }
+    },
+    "taxa_rejeicao_categorias_ineditas": 0.6133333333333333
+  },
+  "por_classe": {
+    "house": {
+      "total": 500,
+      "acertos_com_rejeicao": 476,
+      "acuracia_sem_rejeicao": 0.98,
+      "acuracia_todos_validos": 0.952,
+      "abstencoes": 22,
+      "origem": "Quick, Draw! humano"
+    },
+    "tree": {
+      "total": 500,
+      "acertos_com_rejeicao": 429,
+      "acuracia_sem_rejeicao": 0.894,
+      "acuracia_todos_validos": 0.858,
+      "abstencoes": 40,
+      "origem": "Quick, Draw! humano"
+    },
+    "car": {
+      "total": 500,
+      "acertos_com_rejeicao": 463,
+      "acuracia_sem_rejeicao": 0.94,
+      "acuracia_todos_validos": 0.926,
+      "abstencoes": 24,
+      "origem": "Quick, Draw! humano"
+    },
+    "fish": {
+      "total": 500,
+      "acertos_com_rejeicao": 429,
+      "acuracia_sem_rejeicao": 0.916,
+      "acuracia_todos_validos": 0.858,
+      "abstencoes": 58,
+      "origem": "Quick, Draw! humano"
+    },
+    "circle": {
+      "total": 500,
+      "acertos_com_rejeicao": 452,
+      "acuracia_sem_rejeicao": 0.92,
+      "acuracia_todos_validos": 0.904,
+      "abstencoes": 36,
+      "origem": "Quick, Draw! humano"
+    },
+    "star": {
+      "total": 500,
+      "acertos_com_rejeicao": 429,
+      "acuracia_sem_rejeicao": 0.934,
+      "acuracia_todos_validos": 0.858,
+      "abstencoes": 59,
+      "origem": "Quick, Draw! humano"
+    },
+    "sun": {
+      "total": 500,
+      "acertos_com_rejeicao": 472,
+      "acuracia_sem_rejeicao": 0.956,
+      "acuracia_todos_validos": 0.944,
+      "abstencoes": 19,
+      "origem": "Quick, Draw! humano"
+    },
+    "umbrella": {
+      "total": 500,
+      "acertos_com_rejeicao": 463,
+      "acuracia_sem_rejeicao": 0.942,
+      "acuracia_todos_validos": 0.926,
+      "abstencoes": 21,
+      "origem": "Quick, Draw! humano"
+    },
+    "apple": {
+      "total": 500,
+      "acertos_com_rejeicao": 474,
+      "acuracia_sem_rejeicao": 0.958,
+      "acuracia_todos_validos": 0.948,
+      "abstencoes": 17,
+      "origem": "Quick, Draw! humano"
+    },
+    "flower": {
+      "total": 500,
+      "acertos_com_rejeicao": 445,
+      "acuracia_sem_rejeicao": 0.94,
+      "acuracia_todos_validos": 0.89,
+      "abstencoes": 43,
+      "origem": "Quick, Draw! humano"
+    },
+    "clock": {
+      "total": 500,
+      "acertos_com_rejeicao": 453,
+      "acuracia_sem_rejeicao": 0.952,
+      "acuracia_todos_validos": 0.906,
+      "abstencoes": 33,
+      "origem": "Quick, Draw! humano"
+    },
+    "bicycle": {
+      "total": 500,
+      "acertos_com_rejeicao": 476,
+      "acuracia_sem_rejeicao": 0.97,
+      "acuracia_todos_validos": 0.952,
+      "abstencoes": 19,
+      "origem": "Quick, Draw! humano"
+    },
+    "dog": {
+      "total": 500,
+      "acertos_com_rejeicao": 350,
+      "acuracia_sem_rejeicao": 0.862,
+      "acuracia_todos_validos": 0.7,
+      "abstencoes": 126,
+      "origem": "Quick, Draw! humano"
+    },
+    "heart": {
+      "total": 500,
+      "acertos_com_rejeicao": 500,
+      "acuracia_sem_rejeicao": 1.0,
+      "acuracia_todos_validos": 1.0,
+      "abstencoes": 0,
+      "origem": "sintético próprio"
+    }
+  },
+  "politica": {
+    "confianca": 0.5,
+    "margem": 0.1,
+    "densidade_minima": 0.01,
+    "densidade_maxima": 0.7,
+    "distancia_maxima": 2.0,
+    "desconhecida_maxima": 0.15
+  },
+  "temperatura": 1.3340889697185645,
+  "calibracao": {
+    "nll_antes": 0.26669949293136597,
+    "nll_depois": 0.25229007119475605
+  },
+  "candidatos_validacao": [
+    {
+      "politica": {
+        "confianca": 0.5,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.9069642857142857,
+      "rejeicao": 0.9715116279069768,
+      "objetivo": 0.9392379568106313
+    },
+    {
+      "politica": {
+        "confianca": 0.5,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.9164285714285715,
+      "rejeicao": 0.952906976744186,
+      "objetivo": 0.9346677740863787
+    },
+    {
+      "politica": {
+        "confianca": 0.5,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.9203571428571429,
+      "rejeicao": 0.9395348837209302,
+      "objetivo": 0.9299460132890365
+    },
+    {
+      "politica": {
+        "confianca": 0.5,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.9044642857142857,
+      "rejeicao": 0.9720930232558139,
+      "objetivo": 0.9382786544850499
+    },
+    {
+      "politica": {
+        "confianca": 0.5,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.9139285714285714,
+      "rejeicao": 0.9534883720930233,
+      "objetivo": 0.9337084717607973
+    },
+    {
+      "politica": {
+        "confianca": 0.5,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.9178571428571428,
+      "rejeicao": 0.9401162790697675,
+      "objetivo": 0.9289867109634551
+    },
+    {
+      "politica": {
+        "confianca": 0.6,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.8975,
+      "rejeicao": 0.975,
+      "objetivo": 0.93625
+    },
+    {
+      "politica": {
+        "confianca": 0.6,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.905,
+      "rejeicao": 0.9604651162790697,
+      "objetivo": 0.9327325581395349
+    },
+    {
+      "politica": {
+        "confianca": 0.6,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.9067857142857143,
+      "rejeicao": 0.9569767441860465,
+      "objetivo": 0.9318812292358805
+    },
+    {
+      "politica": {
+        "confianca": 0.6,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.8975,
+      "rejeicao": 0.975,
+      "objetivo": 0.93625
+    },
+    {
+      "politica": {
+        "confianca": 0.6,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.905,
+      "rejeicao": 0.9604651162790697,
+      "objetivo": 0.9327325581395349
+    },
+    {
+      "politica": {
+        "confianca": 0.6,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.9067857142857143,
+      "rejeicao": 0.9569767441860465,
+      "objetivo": 0.9318812292358805
+    },
+    {
+      "politica": {
+        "confianca": 0.7,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.8883928571428571,
+      "rejeicao": 0.9796511627906976,
+      "objetivo": 0.9340220099667773
+    },
+    {
+      "politica": {
+        "confianca": 0.7,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.8928571428571429,
+      "rejeicao": 0.9703488372093023,
+      "objetivo": 0.9316029900332226
+    },
+    {
+      "politica": {
+        "confianca": 0.7,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.8928571428571429,
+      "rejeicao": 0.9703488372093023,
+      "objetivo": 0.9316029900332226
+    },
+    {
+      "politica": {
+        "confianca": 0.7,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.8883928571428571,
+      "rejeicao": 0.9796511627906976,
+      "objetivo": 0.9340220099667773
+    },
+    {
+      "politica": {
+        "confianca": 0.7,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.8928571428571429,
+      "rejeicao": 0.9703488372093023,
+      "objetivo": 0.9316029900332226
+    },
+    {
+      "politica": {
+        "confianca": 0.7,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.8928571428571429,
+      "rejeicao": 0.9703488372093023,
+      "objetivo": 0.9316029900332226
+    },
+    {
+      "politica": {
+        "confianca": 0.8,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.8732142857142857,
+      "rejeicao": 0.9843023255813953,
+      "objetivo": 0.9287583056478406
+    },
+    {
+      "politica": {
+        "confianca": 0.8,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.8741071428571429,
+      "rejeicao": 0.9819767441860465,
+      "objetivo": 0.9280419435215947
+    },
+    {
+      "politica": {
+        "confianca": 0.8,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.8741071428571429,
+      "rejeicao": 0.9819767441860465,
+      "objetivo": 0.9280419435215947
+    },
+    {
+      "politica": {
+        "confianca": 0.8,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.8732142857142857,
+      "rejeicao": 0.9843023255813953,
+      "objetivo": 0.9287583056478406
+    },
+    {
+      "politica": {
+        "confianca": 0.8,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.8741071428571429,
+      "rejeicao": 0.9819767441860465,
+      "objetivo": 0.9280419435215947
+    },
+    {
+      "politica": {
+        "confianca": 0.8,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.8741071428571429,
+      "rejeicao": 0.9819767441860465,
+      "objetivo": 0.9280419435215947
+    },
+    {
+      "politica": {
+        "confianca": 0.9,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.8382142857142857,
+      "rejeicao": 0.9906976744186047,
+      "objetivo": 0.9144559800664451
+    },
+    {
+      "politica": {
+        "confianca": 0.9,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.8382142857142857,
+      "rejeicao": 0.9906976744186047,
+      "objetivo": 0.9144559800664451
+    },
+    {
+      "politica": {
+        "confianca": 0.9,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.8382142857142857,
+      "rejeicao": 0.9906976744186047,
+      "objetivo": 0.9144559800664451
+    },
+    {
+      "politica": {
+        "confianca": 0.9,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.8382142857142857,
+      "rejeicao": 0.9906976744186047,
+      "objetivo": 0.9144559800664451
+    },
+    {
+      "politica": {
+        "confianca": 0.9,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.8382142857142857,
+      "rejeicao": 0.9906976744186047,
+      "objetivo": 0.9144559800664451
+    },
+    {
+      "politica": {
+        "confianca": 0.9,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.8382142857142857,
+      "rejeicao": 0.9906976744186047,
+      "objetivo": 0.9144559800664451
+    },
+    {
+      "politica": {
+        "confianca": 0.95,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.8017857142857143,
+      "rejeicao": 0.9941860465116279,
+      "objetivo": 0.8979858803986711
+    },
+    {
+      "politica": {
+        "confianca": 0.95,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.8017857142857143,
+      "rejeicao": 0.9941860465116279,
+      "objetivo": 0.8979858803986711
+    },
+    {
+      "politica": {
+        "confianca": 0.95,
+        "margem": 0.1,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.8017857142857143,
+      "rejeicao": 0.9941860465116279,
+      "objetivo": 0.8979858803986711
+    },
+    {
+      "politica": {
+        "confianca": 0.95,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.15
+      },
+      "acerto_total": 0.8017857142857143,
+      "rejeicao": 0.9941860465116279,
+      "objetivo": 0.8979858803986711
+    },
+    {
+      "politica": {
+        "confianca": 0.95,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.3
+      },
+      "acerto_total": 0.8017857142857143,
+      "rejeicao": 0.9941860465116279,
+      "objetivo": 0.8979858803986711
+    },
+    {
+      "politica": {
+        "confianca": 0.95,
+        "margem": 0.2,
+        "densidade_minima": 0.01,
+        "densidade_maxima": 0.7,
+        "distancia_maxima": 2.0,
+        "desconhecida_maxima": 0.5
+      },
+      "acerto_total": 0.8017857142857143,
+      "rejeicao": 0.9941860465116279,
+      "objetivo": 0.8979858803986711
+    }
+  ],
+  "historico": {
+    "accuracy": [
+      0.6727474331855774,
+      0.8251365423202515,
+      0.8580204844474792,
+      0.8761603832244873,
+      0.8875938653945923,
+      0.8965187668800354,
+      0.9037542939186096,
+      0.9080545902252197,
+      0.9115017056465149,
+      0.9162968993186951,
+      0.9290785193443298,
+      0.9333105683326721,
+      0.9363822340965271,
+      0.9359044432640076,
+      0.943532407283783
+    ],
+    "loss": [
+      1.0507655143737793,
+      0.6040936708450317,
+      0.49752581119537354,
+      0.4423341453075409,
+      0.4047527611255646,
+      0.37669262290000916,
+      0.3519315719604492,
+      0.33673909306526184,
+      0.3239196240901947,
+      0.3072773218154907,
+      0.26548290252685547,
+      0.2497687190771103,
+      0.23780278861522675,
+      0.2360226958990097,
+      0.2099117487668991
+    ],
+    "val_accuracy": [
+      0.8546448349952698,
+      0.8875682950019836,
+      0.90204918384552,
+      0.9065573811531067,
+      0.9137977957725525,
+      0.916256844997406,
+      0.9196721315383911,
+      0.9206284284591675,
+      0.918169379234314,
+      0.9211748838424683,
+      0.9273223876953125,
+      0.9267759323120117,
+      0.9275956153869629,
+      0.9240437150001526,
+      0.9292349815368652
+    ],
+    "val_loss": [
+      0.5022981762886047,
+      0.40158915519714355,
+      0.35463088750839233,
+      0.3373657166957855,
+      0.32055899500846863,
+      0.31311503052711487,
+      0.3106756806373596,
+      0.3053590655326843,
+      0.3146418333053589,
+      0.32241418957710266,
+      0.30734533071517944,
+      0.3034108281135559,
+      0.30354243516921997,
+      0.31766000390052795,
+      0.3115374743938446
+    ],
+    "learning_rate": [
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0010000000474974513,
+      0.0005000000237487257,
+      0.0005000000237487257,
+      0.0005000000237487257,
+      0.0005000000237487257,
+      0.0002500000118743628
+    ]
+  },
+  "parametros": 170239,
+  "matriz_sem_rejeicao": [
+    [
+      490,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      3,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      2,
+      447,
+      2,
+      0,
+      2,
+      5,
+      3,
+      9,
+      0,
+      24,
+      0,
+      0,
+      6,
+      0
+    ],
+    [
+      2,
+      0,
+      470,
+      2,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      10,
+      13,
+      0
+    ],
+    [
+      1,
+      0,
+      5,
+      458,
+      1,
+      5,
+      2,
+      0,
+      2,
+      1,
+      0,
+      7,
+      18,
+      0
+    ],
+    [
+      0,
+      0,
+      3,
+      6,
+      460,
+      3,
+      0,
+      0,
+      4,
+      2,
+      9,
+      4,
+      9,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      1,
+      1,
+      467,
+      9,
+      2,
+      0,
+      6,
+      0,
+      3,
+      8,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      3,
+      7,
+      478,
+      0,
+      3,
+      1,
+      1,
+      0,
+      6,
+      0
+    ],
+    [
+      1,
+      6,
+      2,
+      2,
+      2,
+      0,
+      0,
+      471,
+      2,
+      4,
+      0,
+      3,
+      7,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      2,
+      3,
+      0,
+      0,
+      0,
+      479,
+      2,
+      5,
+      5,
+      2,
+      0
+    ],
+    [
+      0,
+      5,
+      3,
+      0,
+      3,
+      5,
+      0,
+      0,
+      3,
+      470,
+      0,
+      3,
+      8,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      2,
+      12,
+      0,
+      2,
+      0,
+      2,
+      3,
+      476,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      485,
+      8,
+      0
+    ],
+    [
+      2,
+      3,
+      11,
+      7,
+      3,
+      7,
+      1,
+      5,
+      4,
+      14,
+      2,
+      10,
+      431,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      500
+    ]
+  ],
+  "confusoes": [
+    {
+      "correta": "tree",
+      "prevista": "flower",
+      "quantidade": 24
+    },
+    {
+      "correta": "fish",
+      "prevista": "dog",
+      "quantidade": 18
+    },
+    {
+      "correta": "dog",
+      "prevista": "flower",
+      "quantidade": 14
+    },
+    {
+      "correta": "car",
+      "prevista": "dog",
+      "quantidade": 13
+    },
+    {
+      "correta": "clock",
+      "prevista": "circle",
+      "quantidade": 12
+    },
+    {
+      "correta": "dog",
+      "prevista": "car",
+      "quantidade": 11
+    },
+    {
+      "correta": "car",
+      "prevista": "bicycle",
+      "quantidade": 10
+    },
+    {
+      "correta": "dog",
+      "prevista": "bicycle",
+      "quantidade": 10
+    },
+    {
+      "correta": "tree",
+      "prevista": "umbrella",
+      "quantidade": 9
+    },
+    {
+      "correta": "circle",
+      "prevista": "clock",
+      "quantidade": 9
+    }
+  ],
+  "segundos": 886.27,
+  "ao_vivo": null,
+  "nota": "CNN Keras treinada do zero. Teste novo. Coração sintético; sua taxa não representa desenho humano. Avaliação humana ao vivo pendente."
+}
