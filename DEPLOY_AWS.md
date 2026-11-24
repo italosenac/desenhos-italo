@@ -1,8 +1,11 @@
 # Página pública de apresentação
 
-- Aplicação: http://44.223.109.144
-- Prints e PDF: http://44.223.109.144/apresentacao/
-- Estado do modelo: http://44.223.109.144/estado
+- Aplicação pública HTTPS: https://d1l16t5w3eezyn.cloudfront.net
+- Prints e PDF: https://d1l16t5w3eezyn.cloudfront.net/apresentacao/
+- Estado do modelo: https://d1l16t5w3eezyn.cloudfront.net/estado
+- CloudFront: `EADVJCRL9FFDT`, IPv4/IPv6, certificado AWS, redirecionamento HTTP para HTTPS e cache desativado para preservar respostas dinâmicas.
+- Origem HTTP temporária: `ec2-44-223-109-144.compute-1.amazonaws.com` (44.223.109.144). O HTTPS termina no CloudFront; a conexão CloudFront–origem permanece HTTP nesta implantação rápida de apresentação.
+- Console CloudFront: https://us-east-1.console.aws.amazon.com/cloudfront/v4/home?region=us-east-1#/distributions/EADVJCRL9FFDT
 - Região: us-east-1.
 - Instância: `i-012166d394073d1a2`, nome `desenho-italo-apresentacao`, tipo `t3.small`.
 - Disco: 12 GB gp3 criptografado. HTTP público; SSH fechado. IMDSv2 obrigatório.

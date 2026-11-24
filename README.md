@@ -4,7 +4,7 @@ Projeto de Ítalo Rodrigues Pereira, ADS, 4º módulo, SENAC/PE. Museu fictício
 
 O visitante desenha no Canvas. Uma CNN **treinada neste projeto, do zero**, estima categoria e confiança ou responde “Não sei”. O feedback fica em SQLite; um chat por palavras-chave consulta as estatísticas. As imagens dos visitantes são processadas localmente.
 
-**Versão hospedada para apresentação:** [abrir o site na AWS](http://44.223.109.144) · [prints e PDF online](http://44.223.109.144/apresentacao/). Na versão AWS, os desenhos são enviados ao servidor do projeto, que executa os mesmos pesos. A versão local permanece disponível. Detalhes em [DEPLOY_AWS.md](DEPLOY_AWS.md).
+**Versão hospedada para apresentação:** [abrir o site público com HTTPS](https://d1l16t5w3eezyn.cloudfront.net) · [prints e PDF online](https://d1l16t5w3eezyn.cloudfront.net/apresentacao/). Na versão AWS, os desenhos são enviados ao servidor do projeto, que executa os mesmos pesos. A versão local permanece disponível. Detalhes em [DEPLOY_AWS.md](DEPLOY_AWS.md).
 
 ## Prints para apresentar
 
