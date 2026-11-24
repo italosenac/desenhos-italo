@@ -1,0 +1,17 @@
+{
+  "url": "https://d1l16t5w3eezyn.cloudfront.net",
+  "viewport": "iPhone 13, emulação Chromium",
+  "https_certificado_validado": true,
+  "sem_rolagem_horizontal": true,
+  "palpite": {
+    "aceita": true,
+    "categoria_prevista": "house",
+    "confianca": 0.9999723434448242,
+    "id": 13,
+    "mensagem": "Acho que você desenhou: Casa."
+  },
+  "chat": {
+    "resposta": "[Demonstração] Foram registrados 9 desenhos (tentativas não vazias)."
+  },
+  "nota": "Validação técnica automática, sem feedback; não é sessão humana."
+}
