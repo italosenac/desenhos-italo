@@ -223,7 +223,7 @@ def gerar():
     paginas_pdf[0].save(PASTA/'apresentacao.pdf',save_all=True,append_images=paginas_pdf[1:],resolution=130)
     links=''.join(f'<li><a href="{p.name}">{p.stem}</a> · <a href="{p.stem}.png">PNG</a></li>' for p in paginas)
     (PASTA/'index.html').write_text(pagina('Material para apresentação','Abra as pranchas, os PNGs ou o PDF. Os cards individuais estão em desenho_01.png a desenho_%02d.png.'%len(cards),
-        f'<div class="box"><ul>{links}<li><a href="10_chat.png">Chat real da aplicação — banco de apresentação</a></li><li><a href="apresentacao.pdf">PDF completo</a></li><li><a href="manifesto.json">Origem e resultados dos exemplos</a></li></ul><p>tela_house.png, tela_dog.png, tela_dog_acerto.png, tela_heart.png e tela_outro.png mostram a interface real. Cachorro aparece com um erro e um acerto; a taxa vem do teste completo.</p></div>'),encoding='utf8')
+        f'<div class="box"><ul>{links}<li><a href="10_chat.png">Chat real da aplicação — banco de apresentação</a></li><li><a href="apresentacao.pdf">PDF completo</a></li><li><a href="https://github.com/italosenac/desenhos-italo" target="_blank" rel="noopener noreferrer">GitHub — código-fonte do projeto</a> (repositório privado; acesso autorizado necessário)</li><li><a href="manifesto.json">Origem e resultados dos exemplos</a></li></ul><p>tela_house.png, tela_dog.png, tela_dog_acerto.png, tela_heart.png e tela_outro.png mostram a interface real. Cachorro aparece com um erro e um acerto; a taxa vem do teste completo.</p></div>'),encoding='utf8')
     print(f'Gerados {len(cards)} cards, {len(screenshots)} pranchas, 5 capturas da interface e PDF em {PASTA}',flush=True)
 
 
